@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎄 Новогодний Вишлист 2027 ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gold: #ffd166;
+      --gold-bright: #fff0b3;
+      --crimson: #e63946;
+      --pine: #10b981;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --radius: 24px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #040711;
+      color: var(--text);
+      padding: 0 16px 90px;
+      position: relative;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .aurora-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse at 20% 10%, rgba(16, 185, 129, 0.25), transparent 45%),
+        radial-gradient(ellipse at 80% 15%, rgba(230, 57, 70, 0.25), transparent 45%),
+        radial-gradient(ellipse at 50% 50%, rgba(59, 130, 246, 0.16), transparent 60%),
+        radial-gradient(ellipse at 70% 85%, rgba(255, 209, 102, 0.18), transparent 45%),
+        linear-gradient(180deg, #040814 0%, #0b1636 50%, #050a1a 100%);
+      animation: auroraPulse 10s ease-in-out infinite alternate;
+    }
+
+    @keyframes auroraPulse {
+      0% { filter: hue-rotate(0deg) brightness(1); }
+      100% { filter: hue-rotate(14deg) brightness(1.08); }
+    }
+
+    #snowCanvas, #confettiCanvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+    }
+    #snowCanvas { z-index: 1; }
+    #confettiCanvas { z-index: 300; }
+
+    .garland {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      justify-content: space-around;
+      align-items: flex-start;
+      max-width: 1220px;
+      margin: 0 auto 14px;
+      padding: 0 8px;
+      overflow: hidden;
+      height: 40px;
+    }
+
+    .garland::before {
+      content: "";
+      position: absolute;
+      top: 4px;
+      left: -2%;
+      right: -2%;
+      height: 16px;
+      border-bottom: 2px solid rgba(255, 215, 110, 0.35);
+      border-radius: 50%;
+    }
+
+    .bulb {
+      width: 13px;
+      height: 20px;
+      border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+      margin-top: 11px;
+      position: relative;
+      animation: twinkle 1.6s infinite alternate;
+    }
+
+    .bulb::before {
+      content: "";
+      position: absolute;
+      top: -4px;
+      left: 3.5px;
+      width: 6px;
+      height: 5px;
+      background: #1e293b;
+      border-radius: 2px;
+    }
+
+    .bulb:nth-child(4n+1) { background: #ff4d6d; box-shadow: 0 0 18px #ff4d6d, 0 0 30px #ff4d6d; animation-delay: 0s; }
+    .bulb:nth-child(4n+2) { background: #ffd166; box-shadow: 0 0 18px #ffd166, 0 0 30px #ffd166; animation-delay: 0.4s; }
+    .bulb:nth-child(4n+3) { background: #06d6a0; box-shadow: 0 0 18px #06d6a0, 0 0 30px #06d6a0; animation-delay: 0.8s; }
+    .bulb:nth-child(4n+4) { background: #38bdf8; box-shadow: 0 0 18px #38bdf8, 0 0 30px #38bdf8; animation-delay: 1.2s; }
+
+    @keyframes twinkle {
+      0% { opacity: 0.45; transform: scale(0.9); }
+      100% { opacity: 1; transform: scale(1.12); }
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    header {
+      position: relative;
+      background: linear-gradient(135deg, rgba(190, 18, 60, 0.85) 0%, rgba(127, 29, 29, 0.9) 45%, rgba(6, 78, 59, 0.9) 100%);
+      border: 2px solid rgba(255, 209, 102, 0.55);
+      border-radius: 32px;
+      padding: 36px 24px;
+      margin-bottom: 26px;
+      box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.55),
+        0 0 40px rgba(255, 209, 102, 0.15),
+        inset 0 0 40px rgba(255, 209, 102, 0.2);
+      overflow: hidden;
+      text-align: center;
+    }
+
+    header::before, header::after {
+      content: "🎄";
+      position: absolute;
+      bottom: -8px;
+      font-size: 74px;
+      opacity: 0.24;
+      pointer-events: none;
+    }
+    header::before { left: 16px; transform: rotate(-6deg); }
+    header::after { right: 16px; transform: rotate(6deg); }
+
+    .hero-script {
+      font-family: 'Marck Script', cursive;
+      font-size: clamp(26px, 4vw, 34px);
+      color: var(--gold-bright);
+      text-shadow: 0 2px 16px rgba(255, 209, 102, 0.7);
+      margin-bottom: 6px;
+    }
+
+    header h1 {
+      font-size: clamp(26px, 4.5vw, 42px);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      background: linear-gradient(90deg, #ffffff 0%, #ffe699 35%, #ffffff 65%, #ffd166 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shineText 4s linear infinite;
+      margin-bottom: 12px;
+    }
+
+    @keyframes shineText {
+      to { background-position: 200% center; }
+    }
+
+    header p {
+      font-size: 14.5px;
+      color: #f8fafc;
+      max-width: 680px;
+      margin: 0 auto;
+      line-height: 1.6;
+      opacity: 0.95;
+    }
+
+    .countdown {
+      display: inline-flex;
+      gap: 12px;
+      margin-top: 18px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .cd-box {
+      background: rgba(10, 15, 32, 0.65);
+      backdrop-filter: blur(8px);
+      border: 1.5px solid rgba(255, 209, 102, 0.45);
+      border-radius: 16px;
+      padding: 10px 16px;
+      min-width: 74px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .cd-num {
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--gold-bright);
+      display: block;
+      text-shadow: 0 0 12px rgba(255, 209, 102, 0.5);
+    }
+
+    .cd-label {
+      font-size: 10.5px;
+      color: #cbd5e1;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 600;
+    }
+
+    .festive-divider {
+      margin-top: 16px;
+      font-size: 22px;
+      letter-spacing: 10px;
+      filter: drop-shadow(0 4px 12px rgba(0,0,0,0.4));
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 26px;
+      align-items: center;
+    }
+
+    .search-box {
+      flex: 1;
+      min-width: 230px;
+      padding: 14px 18px;
+      border-radius: 16px;
+      border: 1.5px solid rgba(255, 209, 102, 0.3);
+      background: rgba(15, 23, 42, 0.78);
+      backdrop-filter: blur(14px);
+      color: #fff;
+      font-size: 14.5px;
+      outline: none;
+      transition: 0.2s;
+    }
+
+    .search-box::placeholder { color: #94a3b8; }
+    .search-box:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 4px rgba(255, 209, 102, 0.2);
+    }
+
+    .btn {
+      padding: 13px 17px;
+      border-radius: 16px;
+      border: none;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #ffe082 0%, #f59e0b 100%);
+      color: #1c1917;
+      box-shadow: 0 8px 22px rgba(245, 158, 11, 0.38);
+    }
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(245, 158, 11, 0.55);
+    }
+
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(12px);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+    .btn-glass:hover {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: var(--gold);
+      transform: translateY(-1px);
+    }
+
+    .btn-owner-active {
+      background: linear-gradient(135deg, #10b981 0%, #047857 100%);
+      color: #fff;
+      box-shadow: 0 8px 22px rgba(16, 185, 129, 0.45);
+    }
+
+    .btn-danger {
+      background: rgba(239, 68, 68, 0.2);
+      color: #fca5a5;
+      border: 1px solid rgba(248, 113, 113, 0.45);
+    }
+    .btn-danger:hover { background: rgba(239, 68, 68, 0.35); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .person-card {
+      position: relative;
+      background: linear-gradient(155deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.04) 100%);
+      backdrop-filter: blur(16px);
+      border-radius: var(--radius);
+      padding: 20px;
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
+      cursor: pointer;
+      transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      overflow: hidden;
+    }
+
+    .person-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.16), transparent);
+      transform: skewX(-20deg);
+      transition: 0.6s;
+    }
+
+    .person-card:hover::before {
+      left: 140%;
+    }
+
+    .person-card::after {
+      content: "❄️";
+      position: absolute;
+      right: 13px;
+      top: 11px;
+      font-size: 16px;
+      opacity: 0.5;
+      transition: transform 0.35s ease;
+    }
+
+    .person-card:hover {
+      transform: translateY(-6px) scale(1.015);
+      border-color: var(--gold);
+      box-shadow:
+        0 20px 42px rgba(0, 0, 0, 0.45),
+        0 0 24px rgba(255, 209, 102, 0.25);
+    }
+
+    .person-card:hover::after {
+      transform: rotate(60deg) scale(1.25);
+      opacity: 1;
+    }
+
+    .person-top {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+    }
+
+    .avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 25px;
+      flex-shrink: 0;
+      border: 1.5px solid rgba(255, 255, 255, 0.4);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+    }
+
+    .person-num {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--gold);
+      letter-spacing: 0.05em;
+    }
+
+    .person-name {
+      font-weight: 800;
+      font-size: 17px;
+      line-height: 1.25;
+      color: #fff;
+      word-break: break-word;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.3), rgba(5, 150, 105, 0.42));
+      border: 1px solid rgba(52, 211, 153, 0.5);
+      color: #a7f3d0;
+      width: fit-content;
+    }
+
+    .badge.empty {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.15);
+      color: #cbd5e1;
+      font-weight: 500;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(3, 7, 18, 0.8);
+      backdrop-filter: blur(10px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+      animation: fadeIn 0.2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .modal {
+      background: linear-gradient(180deg, #132147 0%, #091026 100%);
+      border: 1.5px solid rgba(255, 209, 102, 0.5);
+      color: #fff;
+      width: 100%;
+      max-width: 640px;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: 28px;
+      padding: 26px;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.75);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .close-btn {
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      width: 38px;
+      height: 38px;
+      border-radius: 13px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.18s;
+      flex-shrink: 0;
+    }
+    .close-btn:hover {
+      background: var(--crimson);
+      border-color: var(--crimson);
+    }
+
+    .admin-box {
+      background: rgba(255, 209, 102, 0.08);
+      border: 1px solid rgba(255, 209, 102, 0.35);
+      border-radius: 16px;
+      padding: 14px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .admin-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .input {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 13px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      font-size: 14px;
+      outline: none;
+    }
+    .input::placeholder { color: #94a3b8; }
+    .input:focus {
+      border-color: var(--gold);
+      background: rgba(255, 255, 255, 0.13);
+    }
+
+    .owner-toggle {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 13px;
+      color: var(--gold-bright);
+      margin-bottom: 16px;
+      cursor: pointer;
+      user-select: none;
+      background: rgba(255, 209, 102, 0.08);
+      padding: 11px 14px;
+      border-radius: 13px;
+      border: 1px dashed rgba(255, 209, 102, 0.38);
+    }
+
+    .add-box {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 209, 102, 0.28);
+      border-radius: 20px;
+      padding: 16px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .add-box h3 {
+      font-size: 15px;
+      color: var(--gold);
+    }
+
+    .row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    @media (max-width: 520px) {
+      .row-2 { grid-template-columns: 1fr; }
+    }
+
+    .wish-list {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .wish-item {
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 16px;
+      padding: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.06);
+      transition: 0.2s;
+    }
+
+    .wish-item.booked {
+      background: rgba(16, 185, 129, 0.16);
+      border-color: rgba(52, 211, 153, 0.5);
+    }
+
+    .wish-title {
+      font-weight: 700;
+      font-size: 15.5px;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+
+    .wish-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12.5px;
+    }
+
+    .pill {
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 5px 10px;
+      border-radius: 9px;
+      color: #e2e8f0;
+      font-weight: 500;
+    }
+
+    .pill a {
+      color: var(--gold);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .pill a:hover { text-decoration: underline; }
+
+    .wish-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .mini-btn {
+      padding: 7px 11px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.16s;
+    }
+    .mini-btn:hover { background: rgba(255, 255, 255, 0.2); }
+
+    .mini-btn.booked-btn {
+      background: var(--pine);
+      border-color: var(--pine);
+      color: #fff;
+    }
+
+    .mini-btn.del-btn {
+      color: #fca5a5;
+      border-color: rgba(248, 113, 113, 0.35);
+    }
+    .mini-btn.del-btn:hover { background: rgba(239, 68, 68, 0.28); }
+
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      background: linear-gradient(135deg, #065f46, #047857);
+      border: 1.5px solid var(--gold);
+      color: #fff;
+      padding: 13px 18px;
+      border-radius: 16px;
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.5);
+      z-index: 200;
+      transform: translateY(120px);
+      opacity: 0;
+      transition: 0.3s ease;
+    }
+    .toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="aurora-bg"></div>
+  <canvas id="snowCanvas"></canvas>
+  <canvas id="confettiCanvas"></canvas>
+  <div class="garland" id="garland"></div>
+
+  <div class="container">
+    <header>
+      <div class="hero-script">✨ Пусть сбудется каждое новогоднее чудо ✨</div>
+      <h1 id="mainTitle">🎄 Новогодний Вишлист • Участников: 22 🎁</h1>
+      <p>Нажми на свою карточку и напиши, что хочешь получить под ёлочку (с ценой и ссылкой, где купить) — или загляни к друзьям и забронируй для них подарок!</p>
+
+      <div class="countdown">
+        <div class="cd-box"><span class="cd-num" id="cdDays">00</span><span class="cd-label">Дней</span></div>
+        <div class="cd-box"><span class="cd-num" id="cdHours">00</span><span class="cd-label">Часов</span></div>
+        <div class="cd-box"><span class="cd-num" id="cdMins">00</span><span class="cd-label">Минут</span></div>
+        <div class="cd-box"><span class="cd-num" id="cdSecs">00</span><span class="cd-label">Секунд</span></div>
+      </div>
+
+      <div class="festive-divider">🎄 ⭐ 🦌 🎁 ⛄ 🔔 🎄</div>
+    </header>
+
+    <div class="toolbar">
+      <input type="text" id="searchInput" class="search-box" placeholder="🔍 Найти человека под ёлочкой..." />
+      <button class="btn btn-gold" id="ownerBtn" onclick="toggleOwnerMode()">👑 Я организатор</button>
+      <button class="btn btn-gold" id="addPersonBtn" onclick="addNewPerson()" style="display: none;">➕ Добавить человека</button>
+      <button class="btn btn-glass" onclick="exportData()">🎅 Скопировать все списки</button>
+      <button class="btn btn-glass" onclick="launchFireworks()">🎆 Салют</button>
+      <button class="btn btn-glass" id="snowToggleBtn" onclick="toggleSnow()">❄️ Снег: ВКЛ</button>
+    </div>
+
+    <div class="grid" id="peopleGrid"></div>
+  </div>
+
+  <div class="modal-backdrop" id="personModal">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <span class="person-num" id="modalPersonNum">Участник #1</span>
+          <h2 id="modalPersonTitle" style="font-size: 24px; margin-top: 2px;">Имя</h2>
+        </div>
+        <button class="close-btn" onclick="closePersonModal()">✕</button>
+      </div>
+
+      <div class="admin-box" id="adminCardBox" style="display: none;">
+        <div style="font-size: 12.5px; font-weight: 700; color: var(--gold);">👑 Управление карточкой:</div>
+        <div class="admin-row">
+          <input type="text" id="editNameInput" class="input" style="flex: 1; min-width: 180px;" placeholder="Имя участника" />
+          <button class="btn btn-gold" onclick="savePersonName()">Сохранить имя</button>
+          <button class="btn btn-danger" onclick="deleteCurrentPerson()">🗑️ Удалить человека</button>
+        </div>
+      </div>
+
+      <label class="owner-toggle">
+        <input type="checkbox" id="hideBookedToggle" onchange="renderWishList()" />
+        🤫 Это мой список! Скрыть от меня, какие подарки уже забронировали друзья
+      </label>
+
+      <div class="add-box">
+        <h3>🎁 Положить желание под ёлочку</h3>
+        <input type="text" id="wishTitle" class="input" placeholder="Что хочется? (например: Уютный плед, духи или наушники)" />
+        <div class="row-2">
+          <input type="text" id="wishPrice" class="input" placeholder="Цена (например: 15 000 ₸)" />
+          <input type="text" id="wishWhere" class="input" placeholder="Где купить (Kaspi, WB, ссылка...)" />
+        </div>
+        <button class="btn btn-gold" onclick="addWish()" style="justify-content: center;">✨ Добавить в вишлист</button>
+      </div>
+
+      <div class="wish-list" id="wishList"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">🎄 Готово!</div>
+
+  <script>
+    const OWNER_DIGEST = "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4";
+
+    async function computeDigest(value) {
+      const encoded = new TextEncoder().encode(value.trim());
+      const buffer = await crypto.subtle.digest("SHA-256", encoded);
+      return Array.from(new Uint8Array(buffer))
+        .map(b => b.toString(16).padStart(2, "0"))
+        .join("");
+    }
+
+    const INITIAL_NAMES = [
+      "Ангелина", "Софья", "Адина", "Амира", "Амирали",
+      "Диана", "Ваня", "Темирлан", "Мадина", "Мансур",
+      "Никита", "Нурали Б", "Нурали А", "Тамирис", "Юля",
+      "Айлана", "Дима", "Егор", "Артём", "Тамерлан",
+      "Денисхан", "Алима"
+    ];
+
+    const FESTIVE_ICONS = [
+      "🎄", "🎁", "⛄", "🦌", "⭐",
+      "🔔", "🧸", "❄️", "🕯️", "🍪",
+      "🧦", "✨", "🎅", "🤶", "🛷",
+      "🎶", "🌟", "🎀", "🧣", "🍫",
+      "🥂", "🎊", "🪄", "🌲", "💫"
+    ];
+
+    const AVATAR_GRADIENTS = [
+      "linear-gradient(135deg, #f43f5e, #9f1239)",
+      "linear-gradient(135deg, #10b981, #065f46)",
+      "linear-gradient(135deg, #f59e0b, #b45309)",
+      "linear-gradient(135deg, #3b82f6, #1d4ed8)",
+      "linear-gradient(135deg, #ec4899, #9d174d)"
+    ];
+
+    const STORAGE_KEY = "newyear_wishlist_no_pins_v1";
+    let people = loadData();
+    let currentPersonIndex = null;
+    let isOwner = false;
+
+    const garland = document.getElementById("garland");
+    for (let i = 0; i < 30; i++) {
+      const b = document.createElement("div");
+      b.className = "bulb";
+      garland.appendChild(b);
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      setTimeout(() => t.classList.remove("show"), 2700);
+    }
+
+    function loadData() {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved) {
+        try { return JSON.parse(saved); } catch (e) {}
+      }
+      return INITIAL_NAMES.map((name, idx) => ({
+        id: Date.now() + idx,
+        name,
+        wishes: []
+      }));
+    }
+
+    function saveData() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(people));
+    }
+
+    async function toggleOwnerMode() {
+      if (isOwner) {
+        isOwner = false;
+        updateOwnerUI();
+        showToast("🔒 Режим организатора выключен");
+        return;
+      }
+
+      const entered = prompt("Введи пароль организатора:");
+      if (entered === null) return;
+
+      const digest = await computeDigest(entered);
+      if (digest === OWNER_DIGEST) {
+        isOwner = true;
+        updateOwnerUI();
+        launchFireworks();
+        showToast("👑 Режим организатора включён!");
+      } else {
+        showToast("❌ Неверный пароль");
+      }
+    }
+
+    function updateOwnerUI() {
+      const ownerBtn = document.getElementById("ownerBtn");
+      const addPersonBtn = document.getElementById("addPersonBtn");
+
+      if (isOwner) {
+        ownerBtn.textContent = "👑 Организатор (выйти)";
+        ownerBtn.className = "btn btn-owner-active";
+        addPersonBtn.style.display = "inline-flex";
+      } else {
+        ownerBtn.textContent = "👑 Я организатор";
+        ownerBtn.className = "btn btn-gold";
+        addPersonBtn.style.display = "none";
+      }
+
+      if (currentPersonIndex !== null) {
+        document.getElementById("adminCardBox").style.display = isOwner ? "flex" : "none";
+        renderWishList();
+      }
+    }
+
+    function addNewPerson() {
+      if (!isOwner) return;
+      if (people.length >= 100) {
+        showToast("Максимум 100 участников!");
+        return;
+      }
+      const name = prompt("Введи имя (и фамилию) нового участника:");
+      if (!name || !name.trim()) return;
+
+      people.push({
+        id: Date.now() + Math.floor(Math.random() * 1000),
+        name: name.trim(),
+        wishes: []
+      });
+      saveData();
+      renderGrid();
+      launchFireworks();
+      showToast(`🎄 Добавлен участник: ${name.trim()}`);
+    }
+
+    function deleteCurrentPerson() {
+      if (!isOwner || currentPersonIndex === null) return;
+      if (people.length <= 1) {
+        showToast("Должен остаться хотя бы 1 участник!");
+        return;
+      }
+      const person = people[currentPersonIndex];
+      if (!confirm(`Точно удалить «${person.name}» и весь его список?`)) return;
+
+      people.splice(currentPersonIndex, 1);
+      saveData();
+      closePersonModal();
+      showToast(`🗑️ «${person.name}» удалён`);
+    }
+
+    function savePersonName() {
+      if (!isOwner || currentPersonIndex === null) return;
+      const newName = document.getElementById("editNameInput").value.trim();
+      if (!newName) return;
+
+      people[currentPersonIndex].name = newName;
+      document.getElementById("modalPersonTitle").textContent = newName;
+      saveData();
+      renderGrid();
+      showToast("✨ Имя изменено!");
+    }
+
+    function renderGrid() {
+      const query = document.getElementById("searchInput").value.trim().toLowerCase();
+      const grid = document.getElementById("peopleGrid");
+      document.getElementById("mainTitle").textContent = `🎄 Новогодний Вишлист • Участников: ${people.length} 🎁`;
+      grid.innerHTML = "";
+
+      people.forEach((person, index) => {
+        if (query && !person.name.toLowerCase().includes(query)) return;
+
+        const card = document.createElement("div");
+        card.className = "person-card";
+        card.onclick = () => openPersonModal(index);
+
+        const grad = AVATAR_GRADIENTS[index % AVATAR_GRADIENTS.length];
+        const icon = FESTIVE_ICONS[index % FESTIVE_ICONS.length];
+        const count = person.wishes.length;
+        const badgeText = count === 0
+          ? "✉️ Список пока пуст"
+          : `🎁 Подарков: ${count}`;
+
+        card.innerHTML = `
+          <div class="person-top">
+            <div class="avatar" style="background: ${grad}">${icon}</div>
+            <div>
+              <div class="person-num">🎄 №${index + 1}</div>
+              <div class="person-name">${escapeHtml(person.name)}</div>
+            </div>
+          </div>
+          <span class="badge ${count === 0 ? "empty" : ""}">${badgeText}</span>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function openPersonModal(index) {
+      currentPersonIndex = index;
+      const person = people[index];
+      document.getElementById("modalPersonNum").textContent = `${FESTIVE_ICONS[index % FESTIVE_ICONS.length]} Участник #${index + 1}`;
+      document.getElementById("modalPersonTitle").textContent = person.name;
+      document.getElementById("editNameInput").value = person.name;
+      document.getElementById("hideBookedToggle").checked = false;
+      document.getElementById("adminCardBox").style.display = isOwner ? "flex" : "none";
+      renderWishList();
+      document.getElementById("personModal").classList.add("open");
+    }
+
+    function closePersonModal() {
+      document.getElementById("personModal").classList.remove("open");
+      currentPersonIndex = null;
+      renderGrid();
+    }
+
+    function addWish() {
+      if (currentPersonIndex === null) return;
+      const title = document.getElementById("wishTitle").value.trim();
+      const price = document.getElementById("wishPrice").value.trim();
+      const where = document.getElementById("wishWhere").value.trim();
+
+      if (!title) {
+        showToast("🎅 Сначала напиши, какой подарок хочется!");
+        return;
+      }
+
+      people[currentPersonIndex].wishes.push({
+        id: Date.now(),
+        title,
+        price: price || "Цена не указана",
+        where: where || "На усмотрение дарителя",
+        booked: false
+      });
+
+      document.getElementById("wishTitle").value = "";
+      document.getElementById("wishPrice").value = "";
+      document.getElementById("wishWhere").value = "";
+
+      saveData();
+      renderWishList();
+      renderGrid();
+      launchFireworks();
+      showToast("🎁 Подарок добавлен под ёлочку!");
+    }
+
+    function toggleBook(wishId) {
+      const person = people[currentPersonIndex];
+      const wish = person.wishes.find(w => w.id === wishId);
+      if (wish) {
+        wish.booked = !wish.booked;
+        saveData();
+        renderWishList();
+        showToast(wish.booked ? "🎄 Подарок забронирован!" : "Бронь снята");
+      }
+    }
+
+    function deleteWish(wishId) {
+      if (!isOwner) return;
+      const person = people[currentPersonIndex];
+      person.wishes = person.wishes.filter(w => w.id !== wishId);
+      saveData();
+      renderWishList();
+      renderGrid();
+      showToast("🗑️ Подарок удалён");
+    }
+
+    function formatWhere(text) {
+      const escaped = escapeHtml(text);
+      if (/^https?:\/\//i.test(text.trim())) {
+        return `<a href="${escaped}" target="_blank" rel="noopener noreferrer">Открыть ссылку ↗</a>`;
+      }
+      return escaped;
+    }
+
+    function renderWishList() {
+      const list = document.getElementById("wishList");
+      const hideBooked = document.getElementById("hideBookedToggle").checked;
+      const person = people[currentPersonIndex];
+      list.innerHTML = "";
+
+      if (person.wishes.length === 0) {
+        list.innerHTML = `<p style="color: var(--muted); text-align: center; padding: 20px 0;">❄️ Под ёлочкой пока пусто. Добавь первое желание выше!</p>`;
+        return;
+      }
+
+      person.wishes.forEach(wish => {
+        const isBookedVisible = wish.booked && !hideBooked;
+        const item = document.createElement("div");
+        item.className = `wish-item ${isBookedVisible ? "booked" : ""}`;
+
+        item.innerHTML = `
+          <div>
+            <div class="wish-title">🎁 ${escapeHtml(wish.title)}</div>
+            <div class="wish-meta">
+              <span class="pill">💰 ${escapeHtml(wish.price)}</span>
+              <span class="pill">🛍️ ${formatWhere(wish.where)}</span>
+            </div>
+          </div>
+          <div class="wish-actions">
+            ${!hideBooked ? `
+              <button class="mini-btn ${wish.booked ? "booked-btn" : ""}" onclick="toggleBook(${wish.id})">
+                ${wish.booked ? "🎄 Забронировано" : "Забронировать"}
+              </button>
+            ` : ""}
+            ${isOwner ? `
+              <button class="mini-btn del-btn" onclick="deleteWish(${wish.id})">Удалить</button>
+            ` : ""}
+          </div>
+        `;
+        list.appendChild(item);
+      });
+    }
+
+    function exportData() {
+      const summary = people
+        .filter(p => p.wishes.length > 0)
+        .map(p => `🎄 ${p.name}:\n` + p.wishes.map(w => `  🎁 ${w.title} (${w.price}) — ${w.where}`).join("\n"))
+        .join("\n\n");
+
+      const textToCopy = summary || "Пока вишлисты пустые.";
+      navigator.clipboard.writeText(textToCopy).then(() => {
+        showToast("🎅 Все вишлисты скопированы!");
+      });
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    document.getElementById("searchInput").addEventListener("input", renderGrid);
+    renderGrid();
+
+    function updateCountdown() {
+      const now = new Date();
+      const target = new Date(now.getFullYear() + 1, 0, 1, 0, 0, 0);
+      const diff = Math.max(0, target - now);
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / 1000 / 60) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      document.getElementById("cdDays").textContent = String(days).padStart(2, "0");
+      document.getElementById("cdHours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("cdMins").textContent = String(mins).padStart(2, "0");
+      document.getElementById("cdSecs").textContent = String(secs).padStart(2, "0");
+    }
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+
+    const canvas = document.getElementById("snowCanvas");
+    const ctx = canvas.getContext("2d");
+    const confCanvas = document.getElementById("confettiCanvas");
+    const confCtx = confCanvas.getContext("2d");
+    let snowEnabled = true;
+    let flakes = [];
+    let confetti = [];
+
+    function resizeCanvases() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      confCanvas.width = window.innerWidth;
+      confCanvas.height = window.innerHeight;
+    }
+    window.addEventListener("resize", resizeCanvases);
+    resizeCanvases();
+
+    for (let i = 0; i < 95; i++) {
+      flakes.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 3.4 + 1.2,
+        d: Math.random() * 1.1 + 0.4,
+        drift: Math.random() * 0.6 - 0.3
+      });
+    }
+
+    function drawSnow() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      if (snowEnabled) {
+        ctx.fillStyle = "rgba(255, 255, 255, 0.88)";
+        ctx.beginPath();
+        for (const f of flakes) {
+          ctx.moveTo(f.x, f.y);
+          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        }
+        ctx.fill();
+
+        for (const f of flakes) {
+          f.y += f.d;
+          f.x += f.drift;
+          if (f.y > canvas.height) { f.y = -5; f.x = Math.random() * canvas.width; }
+          if (f.x > canvas.width) f.x = 0;
+          if (f.x < 0) f.x = canvas.width;
+        }
+      }
+      requestAnimationFrame(drawSnow);
+    }
+    drawSnow();
+
+    function toggleSnow() {
+      snowEnabled = !snowEnabled;
+      document.getElementById("snowToggleBtn").textContent = snowEnabled ? "❄️ Снег: ВКЛ" : "❄️ Снег: ВЫКЛ";
+    }
+
+    function launchFireworks() {
+      const colors = ["#ffd166", "#ff4d6d", "#06d6a0", "#4cc9f0", "#ffffff"];
+      for (let i = 0; i < 110; i++) {
+        confetti.push({
+          x: window.innerWidth * (0.2 + Math.random() * 0.6),
+          y: window.innerHeight * 0.45,
+          vx: (Math.random() - 0.5) * 12,
+          vy: (Math.random() - 0.85) * 13,
+          size: Math.random() * 6 + 4,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          life: 95 + Math.random() * 45
+        });
+      }
+    }
+
+    function drawConfetti() {
+      confCtx.clearRect(0, 0, confCanvas.width, confCanvas.height);
+      confetti = confetti.filter(p => p.life > 0);
+      for (const p of confetti) {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.25;
+        p.life--;
+        confCtx.fillStyle = p.color;
+        confCtx.fillRect(p.x, p.y, p.size, p.size * 0.6);
+      }
+      requestAnimationFrame(drawConfetti);
+    }
+    drawConfetti();
+  </script>
+</body>
+</html>
